@@ -5,7 +5,7 @@ Republic. I work where PLCs meet language models: I want to put AI agents into r
 the discipline a production line gets. That means defined inputs and outputs, interlocks, a manual
 mode, and a test before anything goes live.
 
-Demo of my personal agent (90 s): https://youtu.be/cEZlavTe3Wg
+Demo of my personal agent (90 s): https://youtu.be/BRHKnf70jbI
 
 **Projects**
 
